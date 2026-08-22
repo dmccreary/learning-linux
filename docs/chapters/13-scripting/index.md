@@ -377,7 +377,7 @@ exit $exit_code
 
 ### Case Study: The Book Building Scripts
 
-Let's look at a real-world example: the [claude-skills book building scripts](https://github.com/dmccreary/claude-skills/tree/main/scripts). This is a family of 19+ shell scripts that all use a common pattern.
+Let's look at a real-world example: the [ibook-skills book building scripts](https://github.com/dmccreary/ibook-skills/tree/main/scripts). This is a family of 19+ shell scripts that all use a common pattern.
 
 #### The BK_HOME Environment Variable
 
@@ -385,7 +385,7 @@ All scripts in this family rely on a single environment variable: `$BK_HOME`. Th
 
 ```sh
 # Set up once in your .bashrc or .zshrc
-export BK_HOME="$HOME/projects/claude-skills"
+export BK_HOME="$HOME/projects/ibook-skills"
 ```
 
 Why is this brilliant?

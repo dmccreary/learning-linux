@@ -114,7 +114,7 @@ Use the chapter-content-generator skill to write chapter 13 @docs/chapters/13-sc
     Mention that tools like Claude Code are VERY good at generating shell scripts, but you still need to know what these scripts can do and not do.
     Create a detailed example of how scripts are often used as wrappers for running
     complex python programs.
-    As a case study, use the book building scripts example here: https://github.com/dmccreary/claude-skills/tree/main/scripts
+    As a case study, use the book building scripts example here: https://github.com/dmccreary/ibook-skills/tree/main/scripts
     Note how this family of shell scripts all use a common BK_HOME environment variable
     to find the Python src code they need to run.
 
@@ -160,8 +160,8 @@ Use the chapter-content-generator skill to write chapter 14 @docs/chapters/13-pa
     Do not add spaces or tabs at the start of lines inside the <details> elements.
     Add an example of a UNIX shell script that will go out and find all the files
     in a book over 300K and shrink them down to a size appropriate for an online book.
-    Use the following code sample:  https://github.com/dmccreary/claude-skills/blob/main/scripts/bk-resize-images
-    Here is the python code that this script calls: https://github.com/dmccreary/claude-skills/blob/main/src/resize-images/compress-images.py
+    Use the following code sample:  https://github.com/dmccreary/ibook-skills/blob/main/scripts/bk-resize-images
+    Here is the python code that this script calls: https://github.com/dmccreary/ibook-skills/blob/main/src/resize-images/compress-images.py
     Note that to reach the goal, the tool has to rerun the compression until the right size is created.
 
     ## 18 Storage and Performance
