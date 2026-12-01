@@ -1,9 +1,9 @@
 ---
 title: Tab Completion Practice
 description: An interactive MicroSim that lets students practice tab completion in a safe, simulated terminal environment before trying it on a real terminal.
-image: /sims/tab-completion/tab-completion.png
-og:image: /sims/tab-completion/tab-completion.png
-twitter:image: /sims/tab-completion/tab-completion.png
+image: sims/tab-completion/tab-completion.png
+og:image: sims/tab-completion/tab-completion.png
+twitter:image: sims/tab-completion/tab-completion.png
 social:
    cards: false
 ---

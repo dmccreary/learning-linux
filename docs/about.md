@@ -2,7 +2,7 @@
 
 **TL;DR** - Linux knowledge can still be a critical part of careers in the age of AI.
 
-![Dan at Bell Labs Cedar Crest Office in Allentown](./img/dan-at-bell-labs.jpeg){width="400px"}
+![Dan at Bell Labs Cedar Crest Office in Allentown](./img/dan-at-bell-labs.png){width="400px"}
 ![Dan McCreary Business Card 1983](./img/dan-mccreary-bell-labs-business-card.jpg){width="300px"}
 
 Knowledge of UNIX and Linux can be a critical part of an engineer's career.

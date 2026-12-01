@@ -1,9 +1,9 @@
 ---
 title: Shell Prompt Anatomy
 description: An interactive MicroSim that helps students recognize and understand each component of a typical Linux shell prompt.
-image: /sims/shell-prompt-anatomy/shell-prompt-anatomy.png
-og:image: /sims/shell-prompt-anatomy/shell-prompt-anatomy.png
-twitter:image: /sims/shell-prompt-anatomy/shell-prompt-anatomy.png
+image: sims/shell-prompt-anatomy/shell-prompt-anatomy.png
+og:image: sims/shell-prompt-anatomy/shell-prompt-anatomy.png
+twitter:image: sims/shell-prompt-anatomy/shell-prompt-anatomy.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: UNIX Philosophy Pipe Diagram
 description: An interactive visualization showing how small UNIX tools connect together via pipes to accomplish complex tasks, demonstrating the "do one thing well" philosophy.
-image: /sims/unix-pipe-diagram/unix-pipe-diagram.png
-og:image: /sims/unix-pipe-diagram/unix-pipe-diagram.png
-twitter:image: /sims/unix-pipe-diagram/unix-pipe-diagram.png
+image: sims/unix-pipe-diagram/unix-pipe-diagram.png
+og:image: sims/unix-pipe-diagram/unix-pipe-diagram.png
+twitter:image: sims/unix-pipe-diagram/unix-pipe-diagram.png
 social:
    cards: false
 ---

@@ -81,6 +81,6 @@ This diagram illustrates the workflow described above. Each node represents a st
 
 ## Related Concepts
 
-- [Getting Help in Linux](../../chapters/05-getting-help/index.md) - Full chapter on Linux help systems
-- [Command Line Basics](../../chapters/03-command-line/index.md) - Introduction to the command line
+- [Getting Help in Linux](../../chapters/03-shell-commands/index.md) - Full chapter on Linux help systems
+- [Command Line Basics](../../chapters/02-terminal-basics/index.md) - Introduction to the command line
 - [Man Pages](../../glossary.md#man-pages) - Glossary entry for manual pages

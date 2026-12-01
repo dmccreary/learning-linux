@@ -1,9 +1,9 @@
 ---
 title: Learning Linux
 description: An intelligent textbook for high-school students on learning the linux operating system.
-image: /img/cover.png
-og:image: /img/cover.png
-twitter:image: /img/cover.png
+image: img/cover.png
+og:image: img/cover.png
+twitter:image: img/cover.png
 social:
    cards: false
 hide:

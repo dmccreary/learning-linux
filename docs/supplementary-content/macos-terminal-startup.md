@@ -415,5 +415,5 @@ chmod +x ~/bin/setup-terminals.sh
 ## See Also
 
 - [AppleScript Language Guide](https://developer.apple.com/library/archive/documentation/AppleScript/Conceptual/AppleScriptLangGuide/)
-- [Terminal.app Scripting Dictionary](Open Script Editor → File → Open Dictionary → Terminal)
+- Terminal.app Scripting Dictionary (Open Script Editor → File → Open Dictionary → Terminal)
 - [launchd.plist man page](https://ss64.com/osx/launchctl.html)

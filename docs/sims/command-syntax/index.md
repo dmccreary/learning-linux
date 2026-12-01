@@ -1,9 +1,9 @@
 ---
 title: Command Syntax Visual Guide
 description: An interactive MicroSim that helps students understand the structure of Linux commands including commands, options, and arguments.
-image: /sims/command-syntax/command-syntax.png
-og:image: /sims/command-syntax/command-syntax.png
-twitter:image: /sims/command-syntax/command-syntax.png
+image: sims/command-syntax/command-syntax.png
+og:image: sims/command-syntax/command-syntax.png
+twitter:image: sims/command-syntax/command-syntax.png
 social:
    cards: false
 ---
