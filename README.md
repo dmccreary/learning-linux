@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/learning-linux)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Flearning--linux-blue?logo=github)](https://github.com/dmccreary/learning-linux)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -17,7 +18,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/learning-linux](
 
 Learning Linux is an interactive, AI-generated intelligent textbook designed to teach high school students the fundamentals of Linux and UNIX systems. This comprehensive 15-week course takes students from UNIX history and shell commands through Raspberry Pi projects, cloud computing, and career pathways in Linux system administration.
 
-Built using MkDocs with the Material theme, this textbook incorporates a learning graph with 550 concepts organized into 16 taxonomy categories, interactive MicroSims using vis-network.js for graph visualization, and AI-assisted content generation using Claude Code Skills. The course leverages the affordable Raspberry Pi 500+ as an ideal platform for hands-on Linux education in school environments.
+Built using MkDocs with the Material theme (it also builds with Zensical, the Rust-based successor to MkDocs from the same team), this textbook incorporates a learning graph with 550 concepts organized into 16 taxonomy categories, interactive MicroSims using vis-network.js for graph visualization, and AI-assisted content generation using Claude Code Skills. The course leverages the affordable Raspberry Pi 500+ as an ideal platform for hands-on Linux education in school environments.
 
 Whether you're a student curious about how computers really work, an educator looking for structured Linux course materials, or a maker wanting to build IoT projects, this textbook provides comprehensive coverage with hands-on interactive elements that make complex concepts accessible and engaging.
 
@@ -61,6 +62,7 @@ This project uses MkDocs with the Material theme:
 ```bash
 pip install mkdocs
 pip install mkdocs-material
+pip install zensical          # also builds with Zensical, the Rust-based successor to MkDocs
 ```
 
 ### Build and Serve Locally
@@ -69,6 +71,7 @@ Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
@@ -167,6 +170,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** - the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[vis-network](https://visjs.org/)** - Network visualization library for learning graphs
 - **[Raspberry Pi Foundation](https://www.raspberrypi.org/)** - Affordable computing for education
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted content generation
